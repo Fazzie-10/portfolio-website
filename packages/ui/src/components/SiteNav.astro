@@ -1,5 +1,5 @@
 ---
-import { SITES, type SiteId } from "../sites";
+import { getSite, type SiteId } from "../sites";
 import ThemeToggle from "./ThemeToggle.astro";
 
 interface Props {
@@ -8,7 +8,7 @@ interface Props {
 }
 
 const { site, links = [] } = Astro.props;
-const current = SITES.find((s) => s.id === site)!;
+const current = getSite(site);
 ---
 
 <header class="sticky top-0 z-50 border-b border-line bg-bg/80 backdrop-blur-md">

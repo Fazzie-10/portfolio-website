@@ -1,7 +1,7 @@
 ---
 import Layout from "../Layout.astro";
 import PostCard from "./PostCard.astro";
-import { SITES, siteUrl, whatsappLink, type SiteId } from "../../sites";
+import { getSite, siteUrl, whatsappLink, type SiteId } from "../../sites";
 import { formatDate, readingMinutes, type BlogFrontmatter } from "../../blog/schema";
 
 interface Related {
@@ -20,7 +20,7 @@ interface Props {
 }
 
 const { site, data, body, related = [], links, defaultTheme } = Astro.props;
-const siteName = SITES.find((s) => s.id === site)!.name;
+const siteName = getSite(site).name;
 const minutes = readingMinutes(body);
 const url = Astro.site ? new URL(Astro.url.pathname, Astro.site).href : Astro.url.href;
 

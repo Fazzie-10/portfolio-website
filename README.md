@@ -7,6 +7,7 @@ One repo, three Astro sites sharing a design system (`packages/ui`).
 | `apps/hub` | http://localhost:4321 | joshuaakintayo.me |
 | `apps/analystfemi` | http://localhost:4322 | analystfemi.joshuaakintayo.me |
 | `apps/automation` | http://localhost:4323 | automation.joshuaakintayo.me |
+| `apps/insightshub` | http://localhost:4324 | research.joshuaakintayo.me (student Chapter 4 site) |
 
 ```bash
 npm install

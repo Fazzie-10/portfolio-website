@@ -1,4 +1,4 @@
-export type SiteId = "hub" | "analystfemi" | "automation";
+export type SiteId = "hub" | "analystfemi" | "automation" | "insightshub";
 
 export interface Site {
   id: SiteId;
@@ -14,6 +14,13 @@ export const SITES: Site[] = [
   { id: "automation", name: "Automation", tagline: "Live products & custom builds", devPort: 4323, domain: "automation.joshuaakintayo.me" },
 ];
 
+// The student Chapter 4 site. It stays out of SITES so the other sites don't list it.
+export const RESEARCH_SITE: Site = { id: "insightshub", name: "InsightsHub", tagline: "Research & Chapter 4", devPort: 4324, domain: "research.joshuaakintayo.me" };
+
+export function getSite(id: SiteId): Site {
+  return [...SITES, RESEARCH_SITE].find((s) => s.id === id)!;
+}
+
 export const WHATSAPP_NUMBER = "2349013506218";
 
 // Set PUBLIC_LOCAL_HOST at build time (e.g. your Wi-Fi IP) to test a production build
@@ -21,7 +28,7 @@ export const WHATSAPP_NUMBER = "2349013506218";
 const LOCAL_HOST = import.meta.env.PUBLIC_LOCAL_HOST as string | undefined;
 
 export function siteUrl(id: SiteId, path = "/"): string {
-  const site = SITES.find((s) => s.id === id)!;
+  const site = getSite(id);
   if (import.meta.env.DEV || LOCAL_HOST) return `http://${LOCAL_HOST ?? "localhost"}:${site.devPort}${path}`;
   return `https://${site.domain}${path}`;
 }
