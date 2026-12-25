@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://insightshub.joshuaakintayo.me/sitemap-index.xml
+Sitemap: https://research.joshuaakintayo.me/sitemap-index.xml

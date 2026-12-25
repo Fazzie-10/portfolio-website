@@ -12,7 +12,7 @@ export const SITES: Site[] = [
   { id: "hub", name: "Joshua Akintayo", tagline: "The story", devPort: 4321, domain: "joshuaakintayo.me" },
   { id: "analystfemi", name: "AnalystFemi", tagline: "Learn data analysis", devPort: 4322, domain: "analystfemi.joshuaakintayo.me" },
   { id: "automation", name: "Automation", tagline: "AI tools & automations", devPort: 4323, domain: "automation.joshuaakintayo.me" },
-  { id: "insightshub", name: "InsightsHub", tagline: "Research & Chapter 4", devPort: 4324, domain: "insightshub.joshuaakintayo.me" },
+  { id: "insightshub", name: "InsightsHub", tagline: "Research & Chapter 4", devPort: 4324, domain: "research.joshuaakintayo.me" },
 ];
 
 export const WHATSAPP_NUMBER = "2349013506218";

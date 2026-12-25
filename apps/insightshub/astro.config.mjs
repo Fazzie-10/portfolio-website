@@ -4,7 +4,7 @@ import sitemap from "@astrojs/sitemap";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  site: "https://insightshub.joshuaakintayo.me",
+  site: "https://research.joshuaakintayo.me",
   server: { port: 4324 },
   integrations: [react(), sitemap()],
   vite: { plugins: [tailwindcss()] },
